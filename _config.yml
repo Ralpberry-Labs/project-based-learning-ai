@@ -1,0 +1,6 @@
+title: "Project-Based Learning: AI Edition - Build AI Apps, Chatbots, RAG and Agents by Language and Difficulty"
+description: "Project-based learning for AI: hands-on tutorials to build AI apps, chatbots, RAG, agents, MCP servers, computer vision and speech projects, grouped by language (Python, JavaScript, TypeScript, Go, Rust, Java, C#, Swift) and difficulty."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

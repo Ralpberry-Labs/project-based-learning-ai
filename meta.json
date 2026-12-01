@@ -1,0 +1,5 @@
+{
+  "description": "Project-based learning for AI: hands-on tutorials to build AI apps, chatbots, RAG, agents, MCP servers, computer vision and speech projects, grouped by language (Python, JavaScript, TypeScript, Go, Rust, Java, C#, Swift) and difficulty.",
+  "topics": ["project-based-learning", "project-based-learning-ai", "ai-projects", "tutorials", "llm-apps", "rag", "ai-agents", "chatbot", "machine-learning-projects", "python", "javascript", "typescript", "golang", "rust", "learn-by-doing"],
+  "pages": true
+}
